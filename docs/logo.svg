@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="SAR Person Detection">
+  <rect width="80" height="80" rx="18" fill="#1d4b33"/>
+  <path d="M16 28V16h12M52 16h12v12M64 52v12H52M28 64H16V52" fill="none" stroke="#ff5a5f" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="40" cy="31" r="7" fill="#fff"/>
+  <path d="M28 57c0-9 5-15 12-15s12 6 12 15z" fill="#fff"/>
+</svg>
