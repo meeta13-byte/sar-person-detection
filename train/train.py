@@ -114,8 +114,8 @@ def main():
     if not counts["sard_images"]:
         raise SystemExit(f"SARD not found under {INPUT}")
 
-    tiled = train("tiled", yamls["tiled"], 1 if SMOKE else 60, 5.0)
-    baseline = train("baseline", yamls["full"], 1 if SMOKE else 60, 2.0)
+    tiled = train("tiled", yamls["tiled"], 1 if SMOKE else 60, float(os.environ.get("TILED_HOURS", 5.0)))
+    baseline = train("baseline", yamls["full"], 1 if SMOKE else 60, float(os.environ.get("BASELINE_HOURS", 2.0)))
 
     methods = {
         "tiled_model_tiled_inference": (tiled, predict_tiled),

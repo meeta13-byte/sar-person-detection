@@ -88,6 +88,8 @@ python3 train/push_kaggle.py <kaggle-username> --smoke   # short 1-epoch check
 python3 train/push_kaggle.py <kaggle-username>           # full run
 ```
 
+Or train on Google Colab: [open the notebook](https://colab.research.google.com/github/meeta13-byte/sar-person-detection/blob/main/train/colab.ipynb), choose a T4 GPU and run all cells. Training is capped at shorter times there.
+
 ### 3. Run the app
 
 Put the trained weights at `weights/best.pt`, then:
