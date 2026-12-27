@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+runs/
+outputs/
+train/build/
+*.zip
+.DS_Store
+kaggle.json
+.env

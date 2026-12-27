@@ -1,0 +1,8 @@
+ultralytics>=8.3
+opencv-python-headless
+pillow
+numpy
+fastapi
+uvicorn
+python-multipart
+gradio>=5
